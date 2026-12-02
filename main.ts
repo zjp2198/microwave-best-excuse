@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "I spun your soup for two whole minutes and kept it perfectly cold — turns out I'm a carousel now, not a cooker.";
+  "I spun your dinner for two full minutes, lights on, beep and all — the heat quit this morning and left me doing all the spinning with none of the cooking.";
 
 // Fail loudly instead of silently writing an entry the gate would refuse.
 if (LINE.length < 1 || LINE.length > 280) {
